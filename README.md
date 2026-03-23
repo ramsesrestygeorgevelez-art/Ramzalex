@@ -1,9 +1,10 @@
+
 # Ramzalex
 
-A programming language like Javascript but better!
+A programming language like Javascript and Typescript but better!
 
 The code for vars are:
-```ramzaweb
+```ramzalex
 Lvar hi = "test"
 Logs.print(hi)
 ```
@@ -22,3 +23,10 @@ turns to:
 let hi = "test"
 console.log(hi)
 ```
+Features:
+
+|Feature| Ramzalex | Javascript / Typescript |
+|--|--|--|
+| Local / Global functions and Variables | :heavy_check_mark: | :x: |
+| Type checking  |  :heavy_check_mark:  | :heavy_check_mark: |
+
